@@ -1,0 +1,28 @@
+body {
+    font-family:sans-serif, 'Times New Roman', Times, serif;
+}
+:root{
+    --vermelho-aurora: #ca2a17;
+    --vermelho-aurora-cadastro: #cb3737;
+    --branco-aurora: #fffaff;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header_customizado{
+    background-color: var(--vermelho-aurora);
+    color: var(--branco-aurora);
+    padding: 20px;
+    text-align: center;
+}
+
+.header_customizado_cadastro{
+    background-color: var(--vermelho-aurora-cadastro);
+    color: var(--branco-aurora);
+    padding: 20px;
+    text-align: center;
+}
